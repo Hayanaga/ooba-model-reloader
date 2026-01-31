@@ -1,0 +1,91 @@
+.ooba-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+    min-width: 260px;
+}
+
+.ooba-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ooba-indicator {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    border: 1px solid #444;
+}
+
+.ooba-indicator.red {
+    background-color: #c0392b;
+}
+
+.ooba-indicator.yellow {
+    background-color: #f1c40f;
+}
+
+.ooba-indicator.green {
+    background-color: #2ecc71;
+}
+
+.ooba-status-text {
+    font-size: 0.9em;
+    opacity: 0.9;
+}
+
+.ooba-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ooba-label {
+    font-size: 0.85em;
+    opacity: 0.8;
+}
+
+.ooba-select {
+    width: 100%;
+}
+
+
+#ooba-load-btn {
+    margin-top: 6px;
+    border: none !important;
+    font-weight: 600 !important;
+    padding: 6px 10px !important;
+    cursor: pointer !important;
+
+    background-color: #2ecc71 !important;
+    color: #ffffff !important;
+}
+
+#ooba-load-btn:disabled {
+    background-color: #c0392b !important;
+    color: #ffffff !important;
+    cursor: not-allowed !important;
+    opacity: 1 !important; 
+}
+
+
+#ooba-load-btn:not(:disabled):hover {
+    filter: brightness(1.1) !important;
+}
+
+
+#ooba-refresh-delay-input {
+    display: none; /* <<--- HIDEN DEPRECATED FUNCTION, Used only for debugging purposes*/
+    color: black !important;
+    width: 120px;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+}
+
+#ooba-panel label > span { /* <<--- HIDEN DEPRECATED FUNCTION, Used only for debugging purposes*/
+    display: none; /* <<--- HIDEN DEPRECATED FUNCTION, Used only for debugging purposes*/
+} /* <<--- HIDEN DEPRECATED FUNCTION, Used only for debugging purposes*/
