@@ -18,5 +18,8 @@ Some debugging options remain hidden in the code, pay no attention to them... I 
 
 # Setup
 
-
 Open your ST Install Extension menu and paste this link "https://github.com/Hayanaga/ooba-model-reloader" then hit install.
+
+# Compatibility
+
+Ooba Version 4.1.1 introduced an annoying (and personally, unnecesary) change to the API "Make the /v1/models endpoint show only the currently loaded model." this breaks the extension ability to detect avalable models, use Ooba V4.0 or 4.1 instead unless you really need more recent versions functionality if you want to keep using this extension, I will try to fix this when I have time.
